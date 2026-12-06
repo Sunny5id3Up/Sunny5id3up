@@ -5,7 +5,7 @@
 
 ⤷　　🌀　　They⠀　﹒ 　Xe　﹒ 　Ey　✧˖°.
 
-✦　　౨౿　birthday: 00.00　﹒ 　︵︵
+✦　　౨౿　birthday: 28.12　﹒ 　︵︵
 
 ⊹ ࣪ ˖ 　﹒ 　Switzerland　:　Chinese 　𓏹ㅤ
 
