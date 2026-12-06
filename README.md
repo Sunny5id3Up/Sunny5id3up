@@ -1,16 +1,30 @@
-## Introducing . . . 
+︶⊹︶︶୨୧︶︶⊹︶︶⊹︶︶୨୧︶︶⊹︶⊹︶︶
+## Introducing 
+︶⊹︶︶୨୧︶︶⊹︶︶⊹︶︶୨୧︶︶⊹︶⊹︶︶
 
-<!--
-**Sunny5id3Up/Sunny5id3up** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+﹑⟡ 　　﹒ 　 [Sol Porgram]　﹒　intro  ◞　🌀
 
-Here are some ideas to get you started:
+⤷　　🌀　　They⠀　﹒ 　Xe　﹒ 　Ey　✧˖°.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+✦　　౨౿　birthday: 00.00　﹒ 　︵︵
+
+⊹ ࣪ ˖ 　﹒ 　Switzerland　:　Chinese 　𓏹ㅤ
+
+࿚ 　　 　Bum　　 †₊◞　　 @Fluffyflamingohater
+
+𓎢𓎟𓎟𓎟𓎟𓎟𓎟𓎟𓎟𓎟𓎟𓎟𓎟𓎟𓎟𓎟𓎡
+
+﹑　 ཀ 　　﹒ 　Very Into **P**highting  　　˖°.
+
+⤷　　✙　　Hetalia Countryhuman +++　◞
+
+✦　　౨౿　byf: Check Strawpage　﹒ 　︵︵
+
+◜ 　﹒ 　dni: Check Strawpage 　　𓏵
+
+𓎢𓎟𓎟𓎟𓎟𓎟𓎟𓎟𓎟𓎟𓎟𓎟𓎟𓎟𓎟𓎟𓎡
+
+⊹ 　﹒ 　[Strawpage](https://the-symptoms-of-devotion.straw.page) 　　˖°.
+
+✦　　౨౿　[Pronouns Page](https://en.pronouns.page/@Sunny5id3up)　﹒ 　︵︵
+
