@@ -9,7 +9,8 @@
 
 ⊹ ࣪ ˖ 　﹒ 　Switzerland　:　Chinese 　𓏹ㅤ
 
-࿚ 　　 　Bum　　 †₊◞　　 @Fluffyflamingohater
+࿚ 　　 　Waa　　 †₊◞　　 [Subby](https://github.com/FluffyFlamingoHater)
+
 
 𓎢𓎟𓎟𓎟𓎟𓎟𓎟𓎟𓎟𓎟𓎟𓎟𓎟𓎟𓎟𓎟𓎡
 
