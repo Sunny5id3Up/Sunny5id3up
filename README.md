@@ -9,7 +9,7 @@
 
 ⊹ ࣪ ˖ 　﹒ 　Switzerland　:　Chinese 　𓏹ㅤ
 
-࿚ 　　 　Guy i spend my free time w..　　 †₊◞　　 [Subby](https://github.com/FluffyFlamingoHater)
+࿚ 　　 　<3 ...　　 †₊◞　　 [Subby](https://github.com/FluffyFlamingoHater)
 
 
 𓎢𓎟𓎟𓎟𓎟𓎟𓎟𓎟𓎟𓎟𓎟𓎟𓎟𓎟𓎟𓎟𓎡
